@@ -1,0 +1,123 @@
+{
+    "merged_events": [
+        {
+            "scene_id": 1,
+            "timestamp": "2026-06-27 19:58:52",
+            "original_text": "The crime scene was located inside a residential apartment situated on the third floor of a multi-storied building in a quiet neighborhood. Upon arrival, the investigating officers observed that the main entrance door was unlocked, with no visible signs of forced entry. This immediately suggested that the victim may have known the assailant. The apartment appeared dimly lit, creating an unsettling atmosphere, and the air inside was heavy with the metallic odor of blood.\n\nThe living room showed clear signs of disturbance. Furniture was displaced, and a glass table lay shattered on the floor, indicating that a struggle had taken place. However, there were no visible bloodstains in this area, suggesting that the altercation may have begun here and later moved to another part of the apartment. Household items were scattered, reflecting panic and resistance during the incident.\n\nThe bedroom was identified as the primary crime scene. The victim, a young adult male, was found lying motionless on the floor near the bed. His body was positioned on his back, and large pools of blood were present beneath his torso. Bloodstains were observed on the bed sheets, floor, and adjacent wall, forming clear patterns that indicated repeated stab injuries. Defensive wounds were visible on the victim’s arms, suggesting an attempt to protect himself during the attack.\n\nA blood-stained knife, believed to be the murder weapon, was found near the body. The presence of this weapon, along with multiple stab wounds, pointed toward a violent and intentional act. Partial fingerprints were recovered from the door handle and nearby furniture, while a mobile phone found on the bedside table was collected for further forensic examination. Footwear impressions discovered on the bedroom floor indicated the possible presence of another individual at the scene.\n\nBased on the condition of the body and the onset of rigor mortis, investigators estimated that the death occurred approximately one to two hours before the crime scene examination. No evidence of forced exit was found, further strengthening the possibility that the perpetrator left the scene calmly after the incident. A neighbor later reported hearing loud voices and an argument shortly before the estimated time of death.\n\nIn conclusion, the crime scene strongly indicated a case of homicide. The nature of the injuries, the lack of forced entry, and the signs of struggle suggested a personal motive rather than a random attack. Further forensic analysis, including DNA testing and post-mortem examination, was recommended to confirm the findings and identify the perpetrator.",
+            "event": {
+                "subject": "analysis",
+                "action": "locate",
+                "location": null,
+                "time": null
+            }
+        },
+        {
+            "type": "audio_event",
+            "audio_file": "backend/uploads/input_audio.mp3",
+            "generated_at": "2026-06-27 19:58:59",
+            "total_scenes": 5,
+            "scenes": [
+                {
+                    "scene_id": 1,
+                    "start_time": 0.0,
+                    "end_time": 11.68,
+                    "text": "Ramesh was going to school and in the lunch time he saw that a man with a lot of",
+                    "event": {
+                        "scene_id": 1,
+                        "timestamp": "2026-06-27 19:58:59",
+                        "original_text": "Ramesh was going to school and in the lunch time he saw that a man with a lot of",
+                        "event": {
+                            "subject": "he",
+                            "action": "go",
+                            "location": null,
+                            "time": null
+                        }
+                    }
+                },
+                {
+                    "scene_id": 2,
+                    "start_time": 11.68,
+                    "end_time": 18.12,
+                    "text": "knives came inside the class and killed a student in the class then everyone",
+                    "event": {
+                        "scene_id": 1,
+                        "timestamp": "2026-06-27 19:58:59",
+                        "original_text": "knives came inside the class and killed a student in the class then everyone",
+                        "event": {
+                            "subject": "knives",
+                            "action": "come",
+                            "location": null,
+                            "time": null
+                        }
+                    }
+                },
+                {
+                    "scene_id": 3,
+                    "start_time": 18.12,
+                    "end_time": 30.84,
+                    "text": "started running around and that man climbed the wall and jumped out of the window",
+                    "event": {
+                        "scene_id": 1,
+                        "timestamp": "2026-06-27 19:58:59",
+                        "original_text": "started running around and that man climbed the wall and jumped out of the window",
+                        "event": {
+                            "subject": "man",
+                            "action": "start",
+                            "location": null,
+                            "time": null
+                        }
+                    }
+                },
+                {
+                    "scene_id": 4,
+                    "start_time": 30.84,
+                    "end_time": 37.12,
+                    "text": "then the teacher came and took the child to the hospital and as soon as the child",
+                    "event": {
+                        "scene_id": 1,
+                        "timestamp": "2026-06-27 19:58:59",
+                        "original_text": "then the teacher came and took the child to the hospital and as soon as the child",
+                        "event": {
+                            "subject": "teacher",
+                            "action": "come",
+                            "location": null,
+                            "time": null
+                        }
+                    }
+                },
+                {
+                    "scene_id": 5,
+                    "start_time": 37.12,
+                    "end_time": 42.28,
+                    "text": "recovered he told that that man was his father",
+                    "event": {
+                        "scene_id": 1,
+                        "timestamp": "2026-06-27 19:58:59",
+                        "original_text": "recovered he told that that man was his father",
+                        "event": {
+                            "subject": "man",
+                            "action": "recover",
+                            "location": null,
+                            "time": null
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "type": "image_event",
+            "caption": "The image shows two people riding bicycles down a street lined with buildings on either side. In the background, there are trees and a clear blue sky.",
+            "event": {
+                "scene_id": 1,
+                "timestamp": "2026-06-27 19:59:16",
+                "original_text": "The image shows two people riding bicycles down a street lined with buildings on either side. In the background, there are trees and a clear blue sky.",
+                "event": {
+                    "subject": "image",
+                    "action": "show",
+                    "location": null,
+                    "time": null
+                }
+            }
+        }
+    ]
+}

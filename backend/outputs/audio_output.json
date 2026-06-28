@@ -1,0 +1,93 @@
+{
+    "type": "audio_event",
+    "audio_file": "backend/uploads/input_audio.mp3",
+    "generated_at": "2026-06-27 19:58:59",
+    "total_scenes": 5,
+    "scenes": [
+        {
+            "scene_id": 1,
+            "start_time": 0.0,
+            "end_time": 11.68,
+            "text": "Ramesh was going to school and in the lunch time he saw that a man with a lot of",
+            "event": {
+                "scene_id": 1,
+                "timestamp": "2026-06-27 19:58:59",
+                "original_text": "Ramesh was going to school and in the lunch time he saw that a man with a lot of",
+                "event": {
+                    "subject": "he",
+                    "action": "go",
+                    "location": null,
+                    "time": null
+                }
+            }
+        },
+        {
+            "scene_id": 2,
+            "start_time": 11.68,
+            "end_time": 18.12,
+            "text": "knives came inside the class and killed a student in the class then everyone",
+            "event": {
+                "scene_id": 1,
+                "timestamp": "2026-06-27 19:58:59",
+                "original_text": "knives came inside the class and killed a student in the class then everyone",
+                "event": {
+                    "subject": "knives",
+                    "action": "come",
+                    "location": null,
+                    "time": null
+                }
+            }
+        },
+        {
+            "scene_id": 3,
+            "start_time": 18.12,
+            "end_time": 30.84,
+            "text": "started running around and that man climbed the wall and jumped out of the window",
+            "event": {
+                "scene_id": 1,
+                "timestamp": "2026-06-27 19:58:59",
+                "original_text": "started running around and that man climbed the wall and jumped out of the window",
+                "event": {
+                    "subject": "man",
+                    "action": "start",
+                    "location": null,
+                    "time": null
+                }
+            }
+        },
+        {
+            "scene_id": 4,
+            "start_time": 30.84,
+            "end_time": 37.12,
+            "text": "then the teacher came and took the child to the hospital and as soon as the child",
+            "event": {
+                "scene_id": 1,
+                "timestamp": "2026-06-27 19:58:59",
+                "original_text": "then the teacher came and took the child to the hospital and as soon as the child",
+                "event": {
+                    "subject": "teacher",
+                    "action": "come",
+                    "location": null,
+                    "time": null
+                }
+            }
+        },
+        {
+            "scene_id": 5,
+            "start_time": 37.12,
+            "end_time": 42.28,
+            "text": "recovered he told that that man was his father",
+            "event": {
+                "scene_id": 1,
+                "timestamp": "2026-06-27 19:58:59",
+                "original_text": "recovered he told that that man was his father",
+                "event": {
+                    "subject": "man",
+                    "action": "recover",
+                    "location": null,
+                    "time": null
+                }
+            }
+        }
+    ]
+}

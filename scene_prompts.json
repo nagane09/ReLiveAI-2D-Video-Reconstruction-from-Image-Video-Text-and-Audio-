@@ -1,0 +1,32 @@
+[
+    {
+        "scene_id": 1,
+        "start_time": 0.0,
+        "end_time": 11.68,
+        "prompt": "2D cartoon animation\n\nScene 1\n\nRamesh was going to school and in the lunch time he saw that a man with a lot of\n\nStyle:\nIndian story animation,\nchildren cartoon style,\nsoft colors,\nclean 2D illustration,\nanimated movie frame,\nexpressive characters,\nschool environment,\ndetailed background,\nfriendly visual storytelling,\nhigh quality animation frame"
+    },
+    {
+        "scene_id": 2,
+        "start_time": 11.68,
+        "end_time": 18.12,
+        "prompt": "2D cartoon animation\n\nScene 2\n\nknives came inside the class and killed a student in the class then everyone\n\nStyle:\nIndian story animation,\nchildren cartoon style,\nsoft colors,\nclean 2D illustration,\nanimated movie frame,\nexpressive characters,\nschool environment,\ndetailed background,\nfriendly visual storytelling,\nhigh quality animation frame"
+    },
+    {
+        "scene_id": 3,
+        "start_time": 18.12,
+        "end_time": 30.84,
+        "prompt": "2D cartoon animation\n\nScene 3\n\nstarted running around and that man climbed the wall and jumped out of the window\n\nStyle:\nIndian story animation,\nchildren cartoon style,\nsoft colors,\nclean 2D illustration,\nanimated movie frame,\nexpressive characters,\nschool environment,\ndetailed background,\nfriendly visual storytelling,\nhigh quality animation frame"
+    },
+    {
+        "scene_id": 4,
+        "start_time": 30.84,
+        "end_time": 37.12,
+        "prompt": "2D cartoon animation\n\nScene 4\n\nthen the teacher came and took the child to the hospital and as soon as the child\n\nStyle:\nIndian story animation,\nchildren cartoon style,\nsoft colors,\nclean 2D illustration,\nanimated movie frame,\nexpressive characters,\nschool environment,\ndetailed background,\nfriendly visual storytelling,\nhigh quality animation frame"
+    },
+    {
+        "scene_id": 5,
+        "start_time": 37.12,
+        "end_time": 42.28,
+        "prompt": "2D cartoon animation\n\nScene 5\n\nrecovered he told that that man was his father\n\nStyle:\nIndian story animation,\nchildren cartoon style,\nsoft colors,\nclean 2D illustration,\nanimated movie frame,\nexpressive characters,\nschool environment,\ndetailed background,\nfriendly visual storytelling,\nhigh quality animation frame"
+    }
+]

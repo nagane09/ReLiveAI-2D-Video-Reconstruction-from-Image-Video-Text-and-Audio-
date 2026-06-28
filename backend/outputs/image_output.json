@@ -1,0 +1,15 @@
+{
+    "type": "image_event",
+    "caption": "The image shows two people riding bicycles down a street lined with buildings on either side. In the background, there are trees and a clear blue sky.",
+    "event": {
+        "scene_id": 1,
+        "timestamp": "2026-06-27 19:59:16",
+        "original_text": "The image shows two people riding bicycles down a street lined with buildings on either side. In the background, there are trees and a clear blue sky.",
+        "event": {
+            "subject": "image",
+            "action": "show",
+            "location": null,
+            "time": null
+        }
+    }
+}
